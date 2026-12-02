@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOCABY — Học từ mỗi ngày</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark">V</div><span>voca<span class="brand-accent">by</span></span></div>
+    <div class="side-label">MENU CHÍNH</div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="home"><span>⌂</span> Tổng quan</button>
+      <button class="nav-item" data-page="learn"><span>▤</span> Học từ vựng</button>
+      <button class="nav-item" data-page="games"><span>🎮</span> Trò chơi</button>
+      <button class="nav-item" data-page="challenges"><span>⚡</span> Thử thách</button>
+      <button class="nav-item" data-page="friends"><span>♧</span> Bạn bè</button>
+      <button class="nav-item" data-page="profile"><span>◎</span> Cá nhân</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="pet-mini">🐣</div><b>Chăm sóc Bibi nhé!</b><p>Học mỗi ngày để Bibi lớn lên.</p>
+      <button class="btn btn-soft btn-full" data-go="profile">Xem linh vật</button>
+    </div>
+    <div class="sidebar-foot">VOCABY © 2026</div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-brand" data-page="home">Vocab<span>y</span></button>
+      <div class="welcome-small">Chào bạn, <b id="helloName">Trang</b> 👋</div>
+      <div class="top-actions"><div class="xp-pill">✦ <span id="topXP">0</span> XP</div><div class="streak-pill">🔥 <span id="topStreak">0</span> ngày</div><button class="avatar" data-go="profile">T</button></div>
+    </header>
+    <section id="page-home" class="page active">
+      <div class="hero">
+        <div class="hero-copy"><span class="eyebrow">THỨ TƯ, 02 THÁNG 12</span><h1>Mỗi ngày một chút,<br><span>giỏi tiếng Anh hơn!</span></h1><p>Hành trình chinh phục từ vựng của bạn bắt đầu từ hôm nay.</p><button class="btn btn-white" data-go="learn">Bắt đầu học ngay <span>→</span></button></div>
+        <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-emoji">🦊</div><div class="float-tag tag-a">✨ Keep going!</div><div class="float-tag tag-b">📚 Learn & play</div></div>
+      </div>
+      <div class="section-head"><div><h2>Tổng quan học tập</h2><p>Nhìn lại những bước tiến của bạn</p></div><span class="date-chip">Tuần này ▾</span></div>
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-icon purple">📖</div><div class="stat-number" id="statWords">0</div><div class="stat-label">Từ đã học</div><div class="stat-note">Cứ tiếp tục nhé!</div></div>
+        <div class="stat-card"><div class="stat-icon orange">🔥</div><div class="stat-number" id="statStreak">0</div><div class="stat-label">Chuỗi ngày học</div><div class="stat-note">Ngày liên tiếp</div></div>
+        <div class="stat-card"><div class="stat-icon blue">✦</div><div class="stat-number" id="statXP">0</div><div class="stat-label">Điểm kinh nghiệm</div><div class="stat-note">XP tích lũy</div></div>
+        <div class="stat-card"><div class="stat-icon green">🏅</div><div class="stat-number" id="statBadges">0</div><div class="stat-label">Huy hiệu</div><div class="stat-note">Thành tích đạt được</div></div>
+      </div>
+      <div class="home-grid">
+        <div class="panel progress-panel"><div class="panel-head"><div><h3>Mục tiêu hôm nay</h3><p>Chỉ cần 10 từ mỗi ngày!</p></div><span class="tiny-icon">🎯</span></div><div class="goal-row"><div class="goal-number"><b id="todayCount">0</b><span>/ 10 từ</span></div><div class="progress-track"><div id="todayBar" class="progress-fill" style="width:0%"></div></div></div><button class="btn btn-primary" data-go="learn">Tiếp tục học</button></div>
+        <div class="panel streak-panel"><div class="panel-head"><div><h3>Chuỗi học tập</h3><p>Đừng để ngọn lửa vụt tắt!</p></div><span class="tiny-icon">🔥</span></div><div class="week-days" id="weekDays"></div><div class="streak-caption">Bạn đang xây dựng một thói quen tuyệt vời.</div></div>
+      </div>
+      <div class="section-head"><div><h2>Học vui mỗi ngày</h2><p>Chọn cách học bạn yêu thích</p></div><button class="text-btn" data-go="games">Tất cả trò chơi →</button></div>
+      <div class="game-grid compact">
+        <button class="game-card" data-game="memory"><span class="game-emoji pink">🃏</span><b>Lật thẻ ghi nhớ</b><small>Ghép từ với nghĩa</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="quiz"><span class="game-emoji yellow">🧠</span><b>Quiz thử thách</b><small>Chọn đáp án đúng</small><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="picture"><span class="game-emoji mint">🖼️</span><b>Nhìn hình đoán từ</b><small>Đoán từ qua hình</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+    <section id="page-learn" class="page">
+      <div class="page-title"><div><span class="eyebrow">BUILD YOUR VOCABULARY</span><h1>Học từ vựng <span>📚</span></h1><p>Khám phá từ mới theo chủ đề và lưu lại từ bạn muốn nhớ.</p></div></div>
+      <div class="toolbar"><div class="search-box">⌕ <input id="wordSearch" placeholder="Tìm kiếm từ vựng..."></div><select id="topicFilter"><option value="all">Tất cả chủ đề</option><option value="Daily life">Đời sống hằng ngày</option><option value="Education">Giáo dục</option><option value="Nature">Thiên nhiên</option><option value="Food">Ẩm thực</option></select></div>
+      <div class="word-grid" id="wordGrid"></div>
+    </section>
+    <section id="page-games" class="page">
+      <div class="page-title"><div><span class="eyebrow">PLAY TO REMEMBER</span><h1>Góc trò chơi <span>🎮</span></h1><p>Chơi một chút, nhớ thật lâu. Chọn thử thách của bạn!</p></div></div>
+      <div class="game-grid" id="allGames">
+        <button class="game-card large" data-game="memory"><span class="game-emoji pink">🃏</span><b>Memory Flip</b><small>Lật thẻ và ghép từ tiếng Anh với nghĩa tiếng Việt.</small><span class="game-meta">+10 XP · Ghi nhớ</span></button>
+        <button class="game-card large" data-game="quiz"><span class="game-emoji yellow">🧠</span><b>Quiz Challenge</b><small>Chọn nghĩa chính xác trong 4 đáp án trước khi hết giờ.</small><span class="game-meta">+15 XP · Kiến thức</span></button>
+        <button class="game-card large" data-game="picture"><span class="game-emoji mint">🖼️</span><b>Picture Guess</b><small>Quan sát hình minh họa và đoán từ tiếng Anh.</small><span class="game-meta">+10 XP · Liên tưởng</span></button>
+        <button class="game-card large" data-game="missing"><span class="game-emoji lavender">🔤</span><b>Missing Letters</b><small>Điền những chữ cái còn thiếu để hoàn thành từ.</small><span class="game-meta">+10 XP · Chính tả</span></button>
+        <button class="game-card large" data-game="listen"><span class="game-emoji peach">🎧</span><b>Listen & Guess</b><small>Nghe phát âm và chọn từ bạn nghe được.</small><span class="game-meta">+10 XP · Lắng nghe</span></button>
+        <button class="game-card large" data-game="scramble"><span class="game-emoji blue">🧩</span><b>Word Scramble</b><small>Sắp xếp chữ cái xáo trộn thành từ có nghĩa.</small><span class="game-meta">+10 XP · Tư duy</span></button>
+      </div>
+    </section>
+    <section id="page-challenges" class="page">
+      <div class="page-title"><div><span class="eyebrow">SMALL STEPS, BIG WINS</span><h1>Thử thách <span>⚡</span></h1><p>Hoàn thành nhiệm vụ để nhận XP và giữ lửa học tập.</p></div></div>
+      <div class="challenge-banner"><div><span class="eyebrow">DAILY QUEST</span><h2>Chinh phục 10 từ mới</h2><p>Học 10 từ vựng bất kỳ trong hôm nay để hoàn thành nhiệm vụ.</p><div class="challenge-progress"><span id="challengeProgress"></span></div><small id="challengeText">0/10 từ đã học hôm nay</small></div><div class="challenge-art">🏆</div></div>
+      <div class="section-head"><div><h2>Nhiệm vụ & phần thưởng</h2><p>Mỗi nỗ lực đều xứng đáng được ghi nhận</p></div></div>
+      <div class="quest-list">
+        <div class="quest"><span class="quest-icon">📘</span><div><b>Học 10 từ mới</b><small>Hoàn thành mục tiêu từ vựng hằng ngày</small></div><strong>+10 XP</strong><span class="quest-status" id="questWords">Đang làm</span></div>
+        <div class="quest"><span class="quest-icon">🎯</span><div><b>Hoàn thành một bài Quiz</b><small>Kiểm tra kiến thức của bạn</small></div><strong>+15 XP</strong><span class="quest-status">Có thể làm</span></div>
+        <div class="quest"><span class="quest-icon">🎮</span><div><b>Chơi một trò chơi</b><small>Học mà chơi, chơi mà học</small></div><strong>+10 XP</strong><span class="quest-status">Có thể làm</span></div>
+        <div class="quest"><span class="quest-icon">🔥</span><div><b>Duy trì 7 ngày liên tiếp</b><small>Nhận huy hiệu chăm chỉ</small></div><strong>+50 XP</strong><span class="quest-status">Mục tiêu dài hạn</span></div>
+      </div>
+      <div class="section-head"><div><h2>Cấp độ của bạn</h2><p>Tích lũy XP để mở khóa danh hiệu mới</p></div></div><div class="level-card"><div class="level-emoji">🌱</div><div class="level-info"><b id="levelName">Beginner</b><small id="levelDesc">Khởi đầu hành trình</small><div class="progress-track"><div id="levelBar" class="progress-fill" style="width:0%"></div></div></div><strong id="levelXP">0 / 100 XP</strong></div>
+    </section>
+    <section id="page-friends" class="page">
+      <div class="page-title"><div><span class="eyebrow">LEARN TOGETHER</span><h1>Bạn bè <span>👥</span></h1><p>Cùng nhau học tập, cùng nhau tiến bộ.</p></div><button class="btn btn-primary" id="inviteBtn">＋ Mời bạn bè</button></div>
+      <div class="friends-grid"><div class="panel"><div class="panel-head"><div><h3>Bảng xếp hạng tuần</h3><p>Những người học chăm chỉ nhất</p></div><span>🏆</span></div><div class="leader-list"><div class="leader"><span class="rank gold">1</span><span class="leader-avatar">🐼</span><div><b>Minh Anh</b><small>Explorer · 12 ngày 🔥</small></div><strong>520 XP</strong></div><div class="leader"><span class="rank silver">2</span><span class="leader-avatar">🐸</span><div><b>Hoàng Nam</b><small>Beginner · 8 ngày 🔥</small></div><strong>410 XP</strong></div><div class="leader"><span class="rank bronze">3</span><span class="leader-avatar">🐱</span><div><b>Lan Phương</b><small>Beginner · 6 ngày 🔥</small></div><strong>350 XP</strong></div><div class="leader you"><span class="rank">4</span><span class="leader-avatar">🦊</span><div><b id="leaderYou">Bạn</b><small>Đang trên hành trình</small></div><strong id="leaderXP">0 XP</strong></div></div></div>
+      <div class="panel"><div class="panel-head"><div><h3>Thử thách nhóm</h3><p>Cùng nhau tạo động lực</p></div><span>🤝</span></div><div class="group-card"><div class="group-avatars">🐼 🐸 🐱 🦊</div><b>7 ngày – 20 từ mỗi ngày</b><p>Nhóm VOCABY Friends cùng chinh phục 140 từ vựng.</p><div class="progress-track"><div class="progress-fill" style="width:42%"></div></div><small>59 / 140 từ · Bản demo</small><button class="btn btn-outline btn-full" id="joinChallenge">Tham gia thử thách</button></div></div></div>
+      <p class="demo-note">※ Dữ liệu bạn bè và bảng xếp hạng hiện là dữ liệu minh họa. Kết nối máy chủ sẽ cho phép kết bạn và thi đua trực tuyến thực tế.</p>
+    </section>
+    <section id="page-profile" class="page">
+      <div class="page-title"><div><span class="eyebrow">YOUR VOCABY JOURNEY</span><h1>Hồ sơ cá nhân <span>👤</span></h1><p>Đây là hành trình bạn đang xây dựng mỗi ngày.</p></div></div>
+      <div class="profile-hero"><div class="profile-avatar">🦊</div><div><h2 id="profileName">Trang</h2><p>Thành viên VOCABY · <span id="profileLevel">Beginner</span></p><div class="profile-pills"><span>✦ <b id="profileXP">0</b> XP</span><span>🔥 <b id="profileStreak">0</b> ngày streak</span></div></div><button class="btn btn-outline" id="editName">Sửa tên</button></div>
+      <div class="pet-section"><div class="pet-scene"><div class="pet-spark">✦ ✧ ✦</div><div class="big-pet" id="bigPet">🐣</div><div class="pet-shadow"></div></div><div class="pet-info"><span class="eyebrow">VIRTUAL PET</span><h2>Xin chào, mình là Bibi!</h2><p id="petMood">Mình rất vui khi được đồng hành cùng bạn. Hãy học mỗi ngày để mình lớn lên nhé!</p><div class="pet-stats"><div><small>Năng lượng</small><b id="petEnergy">20%</b></div><div><small>Cấp độ</small><b id="petLevel">1</b></div><div><small>Xu của bạn</small><b id="coins">0 🪙</b></div></div><button class="btn btn-primary" id="feedPet">Cho Bibi ăn · 20 xu</button></div></div>
+      <div class="section-head"><div><h2>Bộ sưu tập huy hiệu</h2><p>Những cột mốc đáng tự hào</p></div></div><div class="badge-grid" id="badgeGrid"></div>
+      <div class="settings-row"><div><b>Đặt lại dữ liệu học tập</b><small>Xóa XP, streak và tiến độ lưu trên thiết bị này.</small></div><button class="btn btn-danger" id="resetData">Đặt lại</button></div>
+    </section>
+    <section id="page-game" class="page">
+      <button class="back-link" data-go="games">← Quay lại trò chơi</button>
+      <div class="game-stage"><div class="game-stage-head"><span class="eyebrow" id="gameEyebrow">VOCABY GAME</span><span class="game-score">✦ <b id="gameScore">0</b> XP</span></div><h1 id="gameTitle">Trò chơi</h1><p id="gameInstruction">Hoàn thành thử thách để nhận điểm.</p><div id="gameContent"></div><div id="gameFeedback" class="feedback"></div></div>
+    </section>
+    <footer>Made with 💜 for curious minds · VOCABY</footer>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
